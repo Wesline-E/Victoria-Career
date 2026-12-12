@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria Moore career portfolio</title>
+<meta name="claude:search" content="A private career intelligence dashboard for an experienced registered nurse moving from bedside care into remote clinical review and case management. It has tabs for career-path rankings, tailored resumes, verified job listings, cover letters, LinkedIn copy, interview practice, a 30-day plan and an application tracker with CSV export. Styled like a calm healthcare technology app in navy, teal, sage, ivory and gold.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--navy:#101E36;--teal:#137C80;--sage:#BFD8CF;--ivory:#FAF8F3;--gold:#C8A66B;--bg:light-dark(#FAF8F3,#0b1526);--card:light-dark(#ffffff,#13223b);--ink:light-dark(#101E36,#F1EEE6);--soft:light-dark(#4a5568,#b9c4d3);--line:light-dark(#e6e1d6,#24364f);--tint:light-dark(#eef5f2,#14302f);--tealT:light-dark(#137C80,#6fc9c4);--goldT:light-dark(#8a6a2e,#d9bd86);--sh:0 1px 2px rgba(16,30,54,.06),0 8px 28px rgba(16,30,54,.08)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
+p{margin:0 0 .8em}a{color:var(--tealT)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:clamp(18px,2.4vw,28px)}
+.btn{font:600 15px Manrope,sans-serif;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--tealT)}
+.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
+label{font-size:14px;font-weight:600;color:var(--soft)}
+.muted{color:var(--soft)}.small{font-size:14px}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--tint);color:var(--tealT)}
+.pill.gold{background:light-dark(#f5ecdb,#2e2614);color:var(--goldT)}
+.grid{display:grid;gap:18px}
+section.tab{display:none;padding:clamp(28px,4vw,56px) 0}section.tab.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.hero{background:radial-gradient(120% 140% at 85% 10%,#1b3a5c 0%,#101E36 55%,#0b1526 100%);color:#F7F3EA;padding:clamp(28px,5vw,64px) 0 clamp(20px,3vw,36px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.hero .kick{color:var(--gold);font-weight:700;font-size:15px;margin-bottom:10px}
+.hero h1{font-size:clamp(38px,5.4vw,60px);margin-bottom:.15em}
+.hero .sub{font-size:clamp(20px,2.4vw,26px);font-family:"DM Serif Display",serif;color:#cfe6de;margin-bottom:14px}
+.hero blockquote{margin:18px 0 0;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:17px}
+.hero svg{width:100%;height:auto;max-height:380px}
+.float{animation:fl 6s ease-in-out infinite}.float2{animation:fl 7.5s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-10px)}}
+.beat{stroke-dasharray:900;stroke-dashoffset:900;animation:beat 4.2s linear infinite}
+@keyframes beat{60%,100%{stroke-dashoffset:0}}
+.tick{stroke-dasharray:30;stroke-dashoffset:30;animation:tk 5s ease-out infinite}
+.tick.b{animation-delay:.6s}.tick.c{animation-delay:1.2s}
+@keyframes tk{20%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.star{animation:tw 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.star.d2{animation-delay:1.1s}.star.d3{animation-delay:2s}
+@keyframes tw{50%{opacity:.35;transform:scale(.8)}}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-height:260px}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kick">Private Career Intelligence Portfolio</div>
+      <h1>Victoria Moore</h1>
+      <div class="sub">Your Next Chapter in Healthcare</div>
+      <p style="max-width:58ch;color:#dfe7ee">Registered Nurse, BSN &nbsp;|&nbsp; Clinical Documentation Review &nbsp;|&nbsp; Complex Care Coordination &nbsp;|&nbsp; Medicare/CMS Systems</p>
+      <blockquote>“You’re not starting over. You’re transitioning more than a decade of clinical expertise into a different healthcare environment.”</blockquote>
+    </div>
+    <svg viewBox="0 0 520 380" role="img" aria-label="Illustration of a laptop showing a medical record, a clipboard with checkmarks, a stethoscope and a heartbeat line">
+      <defs>
+        <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF8F3"/><stop offset="1" stop-color="#e9efe9"/></linearGradient>
+        <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b4366"/><stop offset="1" stop-color="#1a2d4a"/></linearGradient>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2c690"/><stop offset="1" stop-color="#b08c4f"/></linearGradient>
+      </defs>
+      <ellipse cx="250" cy="328" rx="210" ry="16" fill="#000" opacity=".25"/>
+      <!-- laptop -->
+      <g>
+        <rect x="88" y="92" width="290" height="190" rx="14" fill="url(#metal)"/>
+        <rect x="102" y="106" width="262" height="162" rx="6" fill="url(#scr)"/>
+        <rect x="102" y="106" width="262" height="26" rx="6" fill="#137C80"/>
+        <rect x="102" y="124" width="262" height="8" fill="#137C80"/>
+        <circle cx="118" cy="119" r="5" fill="#BFD8CF"/>
+        <rect x="130" y="115" width="88" height="8" rx="4" fill="#cfe6de"/>
+        <rect x="114" y="144" width="70" height="56" rx="6" fill="#BFD8CF"/>
+        <circle cx="149" cy="164" r="11" fill="#FAF8F3"/><rect x="133" y="180" width="32" height="12" rx="6" fill="#FAF8F3"/>
+        <rect x="196" y="146" width="150" height="7" rx="3.5" fill="#101E36" opacity=".8"/>
+        <rect x="196" y="160" width="120" height="6" rx="3" fill="#9aa8b8"/>
+        <rect x="196" y="172" width="136" height="6" rx="3" fill="#9aa8b8"/>
+        <rect x="196" y="184" width="96" height="6" rx="3" fill="#9aa8b8"/>
+        <rect x="114" y="212" width="232" height="1.5" fill="#d8dfdc"/>
+        <rect x="114" y="222" width="60" height="34" rx="5" fill="#fff" stroke="#e1e6e3"/>
+        <rect x="182" y="222" width="60" height="34" rx="5" fill="#fff" stroke="#e1e6e3"/>
+        <rect x="250" y="222" width="96" height="34" rx="5" fill="#fff" stroke="#e1e6e3"/>
+        <rect x="122" y="240" width="18" height="10" fill="#137C80"/><rect x="144" y="232" width="18" height="18" fill="#BFD8CF"/>
+        <polyline points="190,246 204,236 216,242 234,228" fill="none" stroke="#C8A66B" stroke-width="3" stroke-linecap="round"/>
+        <rect x="258" y="230" width="52" height="5" rx="2.5" fill="#101E36" opacity=".7"/><rect x="258" y="242" width="76" height="5" rx="2.5" fill="#9aa8b8"/>
+        <path d="M60 282 H406 L424 306 Q426 312 418 312 H48 Q40 312 42 306 Z" fill="#c9d1da"/>
+        <path d="M60 282 H406 L410 288 H56 Z" fill="#e9edf1"/>
+        <rect x="206" y="296" width="54" height="6" rx="3" fill="#a9b4c1"/>
+      </g>
+      <!-- clipboard -->
+      <g class="float2">
+        <rect x="372" y="128" width="112" height="150" rx="12" fill="#8a6a3e"/>
+        <rect x="380" y="140" width="96" height="130" rx="6" fill="#FAF8F3"/>
+        <rect x="404" y="120" width="48" height="22" rx="6" fill="url(#gold)"/>
+        <g fill="none" stroke="#137C80" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path class="tick" d="M392 168 l7 7 l12 -14"/>
+          <path class="tick b" d="M392 200 l7 7 l12 -14"/>
+          <path class="tick c" d="M392 232 l7 7 l12 -14"/>
+        </g>
+        <rect x="420" y="164" width="46" height="6" rx="3" fill="#9aa8b8"/>
+        <rect x="420" y="196" width="40" height="6" rx="3" fill="#9aa8b8"/>
+        <rect x="420" y="228" width="44" height="6" rx="3" fill="#9aa8b8"/>
+      </g>
+      <!-- stethoscope -->
+      <g class="float">
+        <path d="M44 70 C40 120 66 150 96 150 C126 150 150 120 146 70" fill="none" stroke="#BFD8CF" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="44" cy="66" r="6" fill="#C8A66B"/><circle cx="146" cy="66" r="6" fill="#C8A66B"/>
+        <path d="M96 150 C96 190 70 200 58 220" fill="none" stroke="#137C80" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="54" cy="232" r="18" fill="url(#gold)"/><circle cx="54" cy="232" r="10" fill="#e9dcc0"/>
+      </g>
+      <!-- heartbeat -->
+      <path class="beat" d="M10 352 H150 L166 352 L178 322 L192 374 L206 336 L216 352 H360 L372 352 L382 330 L394 366 L404 352 H512" fill="none" stroke="#6fc9c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- stars -->
+      <g fill="#C8A66B">
+        <path class="star" d="M300 40 l5 11 12 1 -9 8 3 12 -11 -6 -11 6 3 -12 -9 -8 12 -1z"/>
+        <path class="star d2" d="M470 70 l3 7 8 1 -6 5 2 8 -7 -4 -7 4 2 -8 -6 -5 8 -1z"/>
+        <path class="star d3" d="M220 58 l3 6 7 1 -5 4 1 7 -6 -3 -6 3 1 -7 -5 -4 7 -1z"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+nav.tabs{position:sticky;top:0;z-index:20;background:light-dark(rgba(250,248,243,.92),rgba(11,21,38,.92));backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:thin}
+nav.tabs a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav.tabs a[aria-current=page]{background:var(--navy);color:#fff}
+:root[data-theme=dark] nav.tabs a[aria-current=page]{background:var(--teal)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) nav.tabs a[aria-current=page]{background:var(--teal)}}
+</style>
+<nav class="tabs" aria-label="Dashboard sections"><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap">
+
+<!-- OVERVIEW -->
+<style>
+.welcome{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.stat .n{font-family:"DM Serif Display",serif;font-size:clamp(38px,4.6vw,50px);color:var(--tealT);line-height:1}
+.stat .lbl{font-weight:700;margin:6px 0 4px}
+.stat .when{font-size:13px;color:var(--goldT);font-weight:700}
+.road{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;counter-reset:s}
+.road div{border-radius:14px;padding:16px;background:var(--tint)}
+.road b{display:block;color:var(--tealT);margin-bottom:4px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14px}
+.badges span.k{border-color:var(--gold);background:light-dark(#fbf5ea,#2a2416)}
+.ring{display:flex;gap:16px;align-items:center}
+.ring svg{width:96px;height:96px;flex:none}
+.checks li{margin-bottom:8px}
+@media(max-width:780px){.welcome{grid-template-columns:1fr}}
+</style>
+<section class="tab" id="overview" aria-labelledby="h-ov">
+  <div class="welcome">
+    <div class="card">
+      <h2 id="h-ov">Welcome, Victoria</h2>
+      <p>This portfolio was built around one idea: the work you already do — reading charts closely, chasing down missing information, coordinating complex transplant cases, and getting patients safely from one setting to the next — is the work that clinical review and case management teams hire for.</p>
+      <p>Everything here is drawn from your resume and what you confirmed directly. Nothing has been added that you can’t speak to in an interview. Start with <a href="#career-match">Career Match</a>, apply to the Priority 1 roles in <a href="#jobs">Job Opportunities</a>, and use <a href="#plan">My 30-Day Plan</a> to keep momentum.</p>
+      <p class="small muted">Your progress (checked tasks, notes and application statuses) is saved only in this browser on this device. It isn’t sent anywhere, and it won’t appear on another phone or computer.</p>
+    </div>
+    <div class="card">
+      <h3>Your plan progress</h3>
+      <div class="ring">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--line)" stroke-width="10"/><circle id="ringArc" cx="50" cy="50" r="42" fill="none" stroke="var(--teal)" stroke-width="10" stroke-linecap="round" stroke-dasharray="264" stroke-dashoffset="264" transform="rotate(-90 50 50)" style="transition:stroke-dashoffset .8s"/></svg>
+        <div><div id="ringPct" style="font:400 36px 'DM Serif Display',serif"></div><div class="small muted" id="ringTxt"></div></div>
+      </div>
+      <h3 style="margin-top:18px">Applications</h3>
+      <div id="ovApps" class="small"></div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:44px">What your numbers tell an employer</h2>
+  <p class="muted" style="max-width:70ch">These are historical achievements from earlier roles. Each figure is approximate, as stated on your resume, and is labeled with where and when it happened.</p>
+  <div class="stats" id="stats"></div>
+
+  <div class="card" style="margin-top:18px;border-color:var(--gold)">
+    <span class="pill gold">Current role · since Mar 2026</span>
+    <h3 style="margin-top:10px">Transplant Coordinator, Dallas Children’s Medical Center</h3>
+    <p style="margin:0">You coordinate transplant care for pediatric patients and provide clinical documentation support to the transplant team, partnering with physicians and care teams on timely, accurate clinical decisions. That keeps your solid organ transplant experience current, which transplant case management roles ask for.</p>
+  </div>
+
+  <h2 style="margin-top:44px">Your transition roadmap</h2>
+  <div class="road">
+    <div><b>Now</b>Package is ready: four resumes, letters, LinkedIn copy and six verified openings.</div>
+    <div><b>Week 1</b>Confirm license status, update LinkedIn, apply to Priority 1 roles.</div>
+    <div><b>Week 2</b>Learn Medicare coverage basics and UM workflow; reach out to recruiters.</div>
+    <div><b>Week 3</b>Practice medical necessity summaries and interviews; apply to Priority 2 roles.</div>
+    <div><b>Week 4</b>Follow up, rehearse, and adjust targeting based on who responds.</div>
+  </div>
+
+  <h2 style="margin-top:44px">Skills employers will look for</h2>
+  <div class="badges" id="badges"></div>
+
+  <div class="card" style="margin-top:28px">
+    <h3>Before you send anything: five quick checks</h3>
+    <ol class="checks">
+      <li><b>License type.</b> Look up your Texas RN license on <a href="https://www.nursys.com" target="_blank" rel="noopener">Nursys</a> and note whether it shows as multistate (compact) or single-state. Several strong roles require a compact license, so this one answer opens or closes a lot of doors. Nothing in this portfolio assumes you have one.</li>
+      <li><b>Epic Health Services dates.</b> Your resume shows that RN role starting in June 2012, but your ASN is dated May 2013. A recruiter will notice. Confirm the right start date or title, and Wesline will correct every version.</li>
+      <li><b>ICM, FISS and HIMR.</b> Be ready to say which role you used them in and what you did in each (for example, checking eligibility or claim status). FISS is Medicare’s claims processing system for Part A and institutional claims, and HIMR shows beneficiary eligibility and entitlement records. Confirm the full name of ICM so you can describe it with confidence.</li>
+      <li><b>Travel assignments.</b> Some postings require 2+ years of acute care. If your travel assignments were hospital or acute care units, say so when you apply.</li>
+      <li><b>Location.</b> Remote roles are limited by state. This portfolio assumes you live in Texas, as your resume and current Dallas role suggest. Tell Wesline if that changes.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- CAREER MATCH -->
+<style>
+.lens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.lens h3{font-size:20px}
+.why{background:var(--navy);color:#F3EFE6;border-radius:20px;padding:clamp(20px,3vw,34px);margin:28px 0}
+.why h2{color:#fff}.why li{margin-bottom:8px}
+.prio{margin-top:36px}
+.prio h2 .pill{vertical-align:middle;margin-left:8px;font-family:Manrope,sans-serif}
+.path{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px;align-items:start}
+.bars div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;align-items:center;font-size:13px;margin-bottom:6px}
+.bars i{display:block;height:9px;border-radius:9px;background:var(--line);position:relative;overflow:hidden}
+.bars i::after{content:"";position:absolute;inset:0;width:var(--w);background:var(--teal);border-radius:9px}
+.mcg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+@media(max-width:700px){.path{grid-template-columns:1fr}}
+</style>
+<section class="tab" id="career-match" aria-labelledby="h-cm">
+  <h2 id="h-cm">How three hiring audiences read your background</h2>
+  <div class="lens">
+    <div class="card"><span class="pill">Health insurance recruiter</span><h3 style="margin-top:10px">Scans for keywords and deal-breakers</h3><p>They look for medical necessity, prior authorization, documentation review and payer collaboration, and you have all four. FISS and HIMR stand out because few bedside nurses list Medicare systems. They will also look for InterQual or MCG and for a “UM” or “case manager” title. You have neither, so your resume leads with what the work involved rather than job titles. Their first screening question is often about compact licensure.</p></div>
+    <div class="card"><span class="pill">Managed care hiring manager</span><h3 style="margin-top:10px">Wants a fast, defensible reviewer</h3><p>Can you read a chart quickly, see what’s missing, write a clear clinical summary, and hit turnaround times? Your evidence: reviewing documentation for about 50 patients a day as a travel nurse, flagging incomplete information, and keeping transplant evaluations moving under time-sensitive requirements. Criteria tools can be taught. Judgment and pace are harder to teach.</p></div>
+    <div class="card"><span class="pill">Hospital clinical operations director</span><h3 style="margin-top:10px">Cares about throughput and safe transitions</h3><p>They need nurses who keep patients moving safely, work well with payers, and raise the standard of the team. You coordinated transitions for about 10–15 patients a day, worked with insurers on authorizations, streamlined a lab draw process, and trained new nurses and medical assistants. That points to hospital-side utilization review and complex care coordination.</p></div>
+  </div>
+
+  <div class="why">
+    <h2>Why transplant coordination carries so much weight</h2>
+    <ul>
+      <li><b>It already is review work.</b> A transplant evaluation only moves forward when the record is complete: required testing done, documentation in order, insurance clearance secured. You have been checking cases against requirements for years.</li>
+      <li><b>Payers build whole teams around it.</b> Transplant is one of the most complex and expensive episodes of care, so major insurers run dedicated transplant case management units. Postings from UnitedHealthcare, Cigna, Highmark and Elevance ask for transplant experience, and UnitedHealthcare’s require at least a year of solid organ or bone marrow transplant nursing. Most applicants don’t have it.</li>
+      <li><b>It’s long-term case management.</b> Medication adherence, follow-up schedules, education and coordination across specialties are the same tasks a telephonic case manager handles.</li>
+      <li><b>You speak to both sides.</b> You have worked with physicians, case managers and insurance representatives, so you understand what the reviewer needs and why the provider is asking.</li>
+    </ul>
+  </div>
+
+  <h2>Career pathways, ranked for you</h2>
+  <p class="muted" style="max-width:72ch">Bars show fit with your current experience, ease of entry, pay potential, and how often the role is fully remote. Pay potential is relative, based on postings reviewed in December 2026; exact figures are on the job cards.</p>
+  <div id="paths"></div>
+
+  <h2 style="margin-top:44px">InterQual and MCG: when they matter</h2>
+  <div class="mcg">
+    <div class="card"><span class="pill gold">Genuinely required</span><p style="margin-top:10px">Some postings list criteria experience as a hard requirement, usually with prior managed care UR. In this search: Oscar Health’s Utilization Review Nurse (MCG or InterQual experience plus 1+ year of managed-care UR) and a Molina Care Review Clinician posting asking for 2+ years of MCG experience. These were excluded from your list.</p></div>
+    <div class="card"><span class="pill">Preferred or not mentioned</span><p style="margin-top:10px">None of the six verified openings in your list name InterQual or MCG as a requirement. Several mention only “nationally recognized clinical guidelines.” Medicare contractor roles such as Commence’s Nurse Reviewer apply CMS National and Local Coverage Determinations (NCDs and LCDs) instead, which fits your CMS background.</p></div>
+    <div class="card"><span class="pill">How to handle it</span><p style="margin-top:10px">Apply when criteria experience is listed as preferred. InterQual and MCG are proprietary, and employers usually train new reviewers on whichever one they license. Don’t pay for training before applying. In interviews, be direct: you haven’t used them yet, you have applied clinical standards and CMS-based workflows for years, and you learn new systems quickly.</p></div>
+  </div>
+</section>
+
+<!-- RESUMES -->
+<style>
+.rv{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.rv button{font:600 15px Manrope,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.rv button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.paper{background:#fff;color:#1a1f2b;border-radius:10px;box-shadow:var(--sh);padding:clamp(18px,4vw,48px);max-width:860px;font-size:14.5px;line-height:1.5}
+.paper h4{font:700 14px Manrope,sans-serif;color:#101E36;border-bottom:2px solid #137C80;padding-bottom:3px;margin:18px 0 8px}
+.paper .nm{font:400 30px "DM Serif Display",serif;color:#101E36;text-align:center}
+.paper .hl{text-align:center;color:#137C80;font-weight:700;font-size:14px;margin:4px 0 8px}
+.paper .jt{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700;color:#101E36;margin-top:10px}
+.paper .org{font-style:italic;margin-bottom:4px}
+.paper ul{margin:0;padding-left:20px}.paper li{margin-bottom:3px}
+.paper .sk{columns:3 180px;padding-left:18px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 16px}
+</style>
+<section class="tab" id="resumes" aria-labelledby="h-rs">
+  <h2 id="h-rs">My resumes</h2>
+  <p class="muted" style="max-width:72ch">Four ATS-friendly versions built from your resume: same employers, titles and dates, with different emphasis. Use the one recommended on each job card. Your Word and PDF files, with your contact details, come to you privately from Wesline. This page leaves out your phone, email and address on purpose.</p>
+  <div class="rv" id="rv" role="group" aria-label="Resume version"></div>
+  <p id="rvWhen" class="small" style="max-width:72ch"></p>
+  <div class="tools"><button class="btn" id="copyResume">Copy resume text</button><button class="btn ghost" id="printResume" hidden>Print or save as PDF</button><span id="rsMsg" class="small muted" role="status" style="align-self:center"></span></div>
+  <div class="paper" id="paper"></div>
+</section>
+
+<!-- JOBS -->
+<style>
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin:16px 0 20px}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.job h3{font-size:22px;margin:8px 0 2px}
+.job .co{font-weight:700;color:var(--tealT)}
+.job .pay{font:400 24px "DM Serif Display",serif;margin:10px 0 2px}
+.job dl{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:6px 12px;font-size:14px;margin:12px 0}
+.job dt{font-weight:700;color:var(--soft)}.job dd{margin:0}
+.job .act{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.job .act select{width:auto}
+.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+@media(max-width:520px){.job dl{grid-template-columns:1fr}.job dt{margin-top:6px}}
+</style>
+<section class="tab" id="jobs" aria-labelledby="h-jb">
+  <h2 id="h-jb">Job opportunities</h2>
+  <p class="muted" style="max-width:74ch">Six remote openings were checked against the employer’s own careers page on December 11, 2026. None has a hard requirement you clearly lack. One depends on your license type, and two ask for case management or UM experience that you’ll show through your transplant work. Each is flagged on its card. Fewer than ten passed, so only six are listed. Openings close without notice, so recheck each link before you apply.</p>
+  <div class="filters">
+    <div><label for="fq">Search</label><input id="fq" type="search" placeholder="Title or employer"></div>
+    <div><label for="fc">Category</label><select id="fc"></select></div>
+    <div><label for="fs">Top of published pay</label><select id="fs"><option value="0">Any</option><option value="85000">$85K or more</option><option value="100000">$100K or more</option></select></div>
+    <div><label for="fp">Priority</label><select id="fp"><option value="">All</option><option value="1">Priority 1</option><option value="2">Priority 2</option></select></div>
+    <div><label for="fr">Remote eligibility</label><select id="fr"><option value="">All</option><option value="us">Anywhere in U.S.</option><option value="tx">Texas residents</option></select></div>
+    <div><label for="ft">Application status</label><select id="ft"></select></div>
+  </div>
+  <p id="jobCount" class="small muted" role="status"></p>
+  <div class="jobs" id="jobList"></div>
+
+  <h2 style="margin-top:44px">Watch list</h2>
+  <p class="muted" style="max-width:72ch">Strong matches that appeared on job boards, but their listings couldn’t be confirmed on the employer’s own site. Search each employer’s careers page for the title shown. These links go to the careers homepage, not a specific posting.</p>
+  <div class="watch" id="watch"></div>
+
+  <div class="card" style="margin-top:22px">
+    <h3>Left out on purpose</h3>
+    <ul class="small" style="margin:0" id="excluded"></ul>
+  </div>
+</section>
+
+<!-- COVER LETTERS -->
+<style>
+.letterIn{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:14px 0 20px}
+.letter{white-space:pre-wrap;font-size:16px;line-height:1.65;max-width:72ch}
+.letter mark{background:light-dark(#f5ecdb,#3a2f17);color:inherit;border-radius:4px;padding:0 3px}
+.lt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.lt button{font:600 15px Manrope,sans-serif;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lt button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+</style>
+<section class="tab" id="cover-letters" aria-labelledby="h-cl">
+  <h2 id="h-cl">Cover letters</h2>
+  <p class="muted" style="max-width:70ch">Type the employer and role once and all three letters update. Highlighted words change with your entries.</p>
+  <div class="letterIn">
+    <div><label for="lc">Employer</label><input id="lc" placeholder="UnitedHealthcare"></div>
+    <div><label for="lr">Job title</label><input id="lr" placeholder="Transplant Nurse Case Manager"></div>
+    <div><label for="lm">Greeting name</label><input id="lm" placeholder="Hiring Team"></div>
+  </div>
+  <div class="lt" id="lt" role="group" aria-label="Letter version"></div>
+  <div class="card"><div class="tools"><button class="btn" id="copyLetter">Copy this letter</button><span id="clMsg" class="small muted" role="status" style="align-self:center"></span></div><div class="letter" id="letter"></div></div>
+</section>
+
+<!-- LINKEDIN -->
+<style>
+.li{display:grid;gap:18px}
+.li .card pre{white-space:pre-wrap;font:16px/1.6 Manrope,sans-serif;margin:0}
+.li .hd{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+</style>
+<section class="tab" id="linkedin" aria-labelledby="h-li">
+  <h2 id="h-li">LinkedIn upgrade</h2>
+  <p class="muted" style="max-width:72ch">Paste these into your profile and messages. Turn on “Open to work” for recruiters only, and list target titles such as Transplant Case Manager, RN Case Manager, Clinical Review Nurse and Utilization Review Nurse, with remote as your workplace preference.</p>
+  <div class="li" id="liList"></div>
+</section>
+
+<!-- INTERVIEW -->
+<style>
+.qa details{border-bottom:1px solid var(--line);padding:14px 0}
+.qa summary{cursor:pointer;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center}
+.qa .ans{margin-top:10px;max-width:72ch}
+.qa .tip{font-size:14px;color:var(--goldT);font-weight:600}
+</style>
+<section class="tab" id="interview" aria-labelledby="h-iv">
+  <h2 id="h-iv">Interview prep</h2>
+  <p class="muted" style="max-width:72ch">Sample answers in your voice, built only from your real experience. Make them yours: say them out loud, trim them to about 90 seconds, and use your own words where these sound unnatural.</p>
+  <div class="card qa" id="qa"></div>
+  <div class="card" style="margin-top:18px">
+    <h3>Questions to ask them</h3>
+    <ul style="margin:0">
+      <li>What does a typical day’s queue look like, and what turnaround times does the team work to?</li>
+      <li>Which criteria sets or guidelines do reviewers use, and how is training structured for new nurses?</li>
+      <li>When a case doesn’t meet criteria, how does the hand-off to the medical director work?</li>
+      <li>How do you measure success for someone in this role at 90 days?</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PLAN -->
+<style>
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.week h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.week h3 small{font:700 13px Manrope,sans-serif;color:var(--tealT)}
+.task{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.task input{width:22px;height:22px;min-height:0;flex:none;margin-top:3px;accent-color:var(--teal)}
+.task label{color:var(--ink);font-weight:500;font-size:15px;cursor:pointer}
+.task.done label{color:var(--soft);text-decoration:line-through}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px}
+</style>
+<section class="tab" id="plan" aria-labelledby="h-pl">
+  <h2 id="h-pl">My 30-day plan</h2>
+  <p class="muted" style="max-width:72ch">Check tasks off as you go. Finishing a week earns a small celebration. Nothing here asks you to buy a certification before applying.</p>
+  <div class="weeks" id="weeks"></div>
+  <h2 style="margin-top:44px">Learning resources</h2>
+  <div class="res" id="res"></div>
+</section>
+
+<!-- TRACKER -->
+<style>
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px;margin:14px 0 20px}
+.pipe button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:12px;cursor:pointer;min-height:44px}
+.pipe button[aria-pressed=true]{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal) inset}
+.pipe b{display:block;font:400 30px "DM Serif Display",serif;color:var(--tealT)}
+.app{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr) minmax(0,1.2fr) auto;gap:12px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
+.app .t{font-weight:700}.app textarea{min-height:44px;resize:vertical}
+.app .x{background:none;border:0;color:var(--soft);cursor:pointer;min-height:44px;min-width:44px;font-size:22px}
+.addf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;align-items:end}
+#csvBox{display:none;margin-top:12px}#csvBox.on{display:block}
+#csvBox textarea{min-height:140px;font:13px ui-monospace,monospace}
+@media(max-width:760px){.app{grid-template-columns:1fr auto}.app>:nth-child(2),.app>:nth-child(3){grid-column:1/-1}}
+</style>
+<section class="tab" id="tracker" aria-labelledby="h-tr">
+  <h2 id="h-tr">Application tracker</h2>
+  <p class="muted" style="max-width:72ch">Your six verified openings are already listed. Add any others you apply to. Everything saves automatically in this browser on this device only. Export a CSV now and then as a backup.</p>
+  <div class="pipe" id="pipe" role="group" aria-label="Filter by status"></div>
+  <div class="card">
+    <div class="tools"><button class="btn" id="exportCsv">Export CSV</button><button class="btn ghost" id="copyCsv">Copy CSV</button><span id="csvMsg" class="small muted" role="status" style="align-self:center"></span></div>
+    <div id="csvBox"><label for="csvText">CSV text (select all and copy if the button doesn’t work here)</label><textarea id="csvText" readonly></textarea></div>
+    <div id="apps"></div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3>Add an application</h3>
+    <form id="addForm" class="addf">
+      <div><label for="aTitle">Job title</label><input id="aTitle" required></div>
+      <div><label for="aCo">Employer</label><input id="aCo" required></div>
+      <div><label for="aLink">Posting link</label><input id="aLink" type="url" placeholder="https://"></div>
+      <div><label for="aStatus">Status</label><select id="aStatus"></select></div>
+      <div><button class="btn" type="submit">Add to tracker</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--navy);color:#EDE8DD;margin-top:40px;padding:clamp(32px,5vw,64px) 0}
+footer .note{max-width:70ch;font-family:"DM Serif Display",serif;font-size:clamp(19px,2.2vw,23px);line-height:1.5}
+footer .sig{color:var(--gold);font-weight:700;margin-top:10px}
+footer .fine{font-size:13px;color:#b9c4d3;margin-top:26px;max-width:80ch}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:50}
+</style>
+<footer>
+  <div class="wrap">
+    <div class="note">
+      <p>Victoria, you’ve spent more than a decade caring for others, coordinating complex treatments, and making important clinical decisions. Your next chapter is about finding opportunities that recognize the value of that experience while giving you room to grow professionally. You have already built the foundation. Now it’s time to position it differently.</p>
+      <p>Thank you for trusting me to be part of your journey.</p>
+    </div>
+    <div class="sig">— Wesline</div>
+    <p class="fine">Prepared December 11, 2026 for Victoria Moore. Job details were checked on employer career sites that day and may change. This page deliberately leaves out phone numbers, email, home address and license numbers.</p>
+  </div>
+</footer>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+{
+const RESUME = {"name": "VICTORIA MOORE, RN, BSN", "roles": [{"id": "dcmc2", "title": "Transplant Coordinator", "org": "Dallas Children's Medical Center", "loc": "Dallas, TX", "dates": "Mar 2026 – Present", "bullets": {"c1": "Coordinate transplant care for pediatric patients and provide clinical documentation support to the transplant team.", "c2": "Partner with physicians and interdisciplinary care teams to support timely, accurate clinical decision-making."}}, {"id": "medstar", "title": "Kidney Transplant Coordinator", "org": "MedStar Georgetown University Hospital", "loc": "Washington, DC", "dates": "Jan 2024 – Mar 2026", "bullets": {"m1": "Reviewed clinical documentation and medical records for completeness, identified required diagnostic testing, and supported clinical decision-making and medical necessity determinations.", "m2": "Worked with physicians, nurses, insurance representatives, and case management teams to secure the clinical information required for prior authorizations.", "m3": "Coordinated discharge planning and safe transitions of care for approximately 10–15 patients daily, communicating relevant clinical information to post-acute care teams.", "m4": "Educated approximately 40 patients daily on treatment plans, medication management, procedures, and follow-up requirements to support adherence and continuity of care.", "m5": "Streamlined the same-day lab draw process in clinic, accelerating result turnaround so clinical interventions could begin sooner.", "m6": "Trained and mentored new nurses and medical assistants on transplant documentation and coordination protocols, supporting consistent compliance with clinical standards.", "m7": "Prioritized multiple complex cases under time-sensitive evaluation requirements while keeping clinical documentation accurate and complete."}}, {"id": "travel", "title": "Travel Registered Nurse", "org": "Various Healthcare Facilities", "loc": "Multiple Locations", "dates": "Mar 2020 – Jan 2024", "bullets": {"t1": "Reviewed physician documentation, laboratory results, imaging, and treatment plans for approximately 50 patients daily to support clinical assessment and care planning.", "t2": "Identified missing or incomplete clinical information and communicated findings to the appropriate healthcare professionals.", "t3": "Served as team lead overseeing nurses and medical assistants across assignments, coordinating scheduling and clinical workflow.", "t4": "Triaged patients by evaluating symptoms and clinical urgency, recognizing changes in condition, and supporting timely interventions.", "t5": "Applied evidence-based practices and established protocols to support quality outcomes, patient safety, and compliance with clinical standards.", "t6": "Coordinated with physicians and interdisciplinary teams to implement care plans and communicate changes in patient condition."}}, {"id": "dcmc1", "title": "Registered Nurse", "org": "Dallas Children's Medical Center", "loc": "Dallas, TX", "dates": "Sep 2016 – Jan 2020", "bullets": {"d1": "Provided pediatric nursing care across approximately six specialty clinics, including urology, behavioral health, and gastroenterology.", "d2": "Maintained accurate clinical records of assessments, interventions, and treatment updates for approximately 30 patients daily.", "d3": "Coordinated care with physicians, therapists, social workers, patients, and families.", "d4": "Educated caregivers on procedures, treatment expectations, discharge instructions, and ongoing care recommendations.", "d5": "Reviewed clinical information and performed ongoing assessments to support treatment and care-planning decisions."}}, {"id": "epic", "title": "Registered Nurse", "org": "Epic Health Services", "loc": "Fort Worth, TX", "dates": "Jun 2012 – May 2016", "bullets": {"e1": "Managed comprehensive nursing care for approximately 20 patients, including wound management, infection prevention, and individualized treatment interventions.", "e2": "Triaged presenting conditions, recognized urgent concerns, and directed appropriate interventions.", "e3": "Completed physical assessments and medical histories, monitored vital signs, and escalated changes requiring clinical attention.", "e4": "Maintained complete, accurate patient records and educated patients and caregivers on treatment and ongoing care needs."}}], "education": [["Bachelor of Science in Nursing", "Capella University – Minneapolis, MN", "Jun 2024"], ["Associate of Science in Nursing", "Indian Hills College – Ottumwa, IA", "May 2013"]], "licenses": ["Registered Nurse (RN) – Active License (number available upon request)", "Pediatric Advanced Life Support (PALS)", "CPR Certified"], "tech": [["Electronic Health Records", "Epic, Cerner"], ["Medicare/CMS-based systems", "ICM, FISS, HIMR"]], "variants": [{"key": "master", "label": "Master Resume", "file": "Victoria_Moore_Resume_Master", "headline": "Registered Nurse, BSN | Clinical Documentation Review | Complex Care Coordination | Medicare/CMS Systems", "summary": "Registered Nurse with 13+ years of clinical experience across hospital, outpatient, pediatric, and solid organ transplant settings. Brings a reviewer's eye for clinical documentation, hands-on medical necessity and prior authorization support, and deep experience coordinating complex care across interdisciplinary teams. Experienced with Epic and Cerner and with Medicare/CMS-based systems (ICM, FISS, HIMR). Trusted to train and lead clinical staff, keep documentation accurate under time pressure, and move patients safely through transitions of care.", "skills": ["Clinical Documentation Review", "Medical Necessity Support", "Prior Authorization Coordination", "Complex Care Coordination", "Discharge Planning & Care Transitions", "Interdisciplinary Collaboration", "Clinical Judgment & Decision-Making", "Medicare/CMS Systems (ICM, FISS, HIMR)", "Team Leadership & Training", "Patient Education", "Quality Improvement", "Epic & Cerner EHR"], "pick": {"dcmc2": ["c1", "c2"], "medstar": ["m1", "m2", "m3", "m4", "m5", "m6", "m7"], "travel": ["t1", "t2", "t3", "t4", "t5", "t6"], "dcmc1": ["d1", "d2", "d3", "d4"], "epic": ["e1", "e2", "e4"]}}, {"key": "ur", "label": "Clinical Review & Utilization Management", "file": "Victoria_Moore_Resume_Clinical_Review_UM", "headline": "Registered Nurse, BSN | Clinical Review | Medical Necessity Support | Prior Authorization | Medicare/CMS Systems", "summary": "Registered Nurse with 13+ years of clinical experience and a strong foundation in clinical documentation review, medical necessity support, and prior authorization coordination. As a kidney transplant coordinator, reviewed medical records for completeness, identified required testing, and worked with insurance representatives to secure the clinical information payers need. Experienced with Medicare/CMS-based systems (ICM, FISS, HIMR) as well as Epic and Cerner. Brings sound clinical judgment, close attention to detail, and the discipline to work accurately against time-sensitive requirements.", "skills": ["Clinical Documentation Review", "Medical Record Review", "Medical Necessity Support", "Prior Authorization Coordination", "Payer & Insurance Collaboration", "Medicare/CMS Systems (ICM, FISS, HIMR)", "Clinical Judgment & Decision-Making", "Documentation Accuracy", "Discharge Planning", "Time-Sensitive Case Prioritization", "Interdisciplinary Collaboration", "Epic & Cerner EHR"], "pick": {"dcmc2": ["c1", "c2"], "medstar": ["m1", "m2", "m7", "m3", "m5", "m6"], "travel": ["t1", "t2", "t5", "t4", "t3"], "dcmc1": ["d2", "d5", "d1"], "epic": ["e1", "e4"]}}, {"key": "cm", "label": "RN Case Management & Care Coordination", "file": "Victoria_Moore_Resume_Case_Management", "headline": "Registered Nurse, BSN | RN Case Management | Transplant & Complex Care Coordination | Care Transitions", "summary": "Registered Nurse with 13+ years of experience coordinating care for complex patient populations, including solid organ transplant patients, pediatric specialty patients, and acute care patients across many facilities. Coordinated discharge planning and transitions of care for approximately 10–15 patients daily and educated approximately 40 patients daily on treatment plans, medications, and follow-up. Works easily with physicians, case managers, insurers, and families, and brings the clinical depth to support high-acuity patients over the long term.", "skills": ["Transplant Care Coordination", "Complex Case Management", "Discharge Planning & Care Transitions", "Patient & Caregiver Education", "Care Plan Development", "Interdisciplinary Collaboration", "Prior Authorization Coordination", "Medical Necessity Support", "Clinical Documentation", "Pediatric & Adult Populations", "Medicare/CMS Systems (ICM, FISS, HIMR)", "Epic & Cerner EHR"], "pick": {"dcmc2": ["c1", "c2"], "medstar": ["m3", "m4", "m2", "m1", "m7", "m6"], "travel": ["t6", "t1", "t4", "t3", "t2"], "dcmc1": ["d1", "d3", "d4", "d2"], "epic": ["e1", "e3"]}}, {"key": "qo", "label": "Clinical Quality & Healthcare Operations", "file": "Victoria_Moore_Resume_Quality_Operations", "headline": "Registered Nurse, BSN | Clinical Quality | Documentation Accuracy | Healthcare Operations & Process Improvement", "summary": "Registered Nurse with 13+ years of clinical experience and a steady focus on documentation accuracy, protocol compliance, and better clinical workflow. Streamlined a same-day lab draw process to speed result turnaround, trained new nurses and medical assistants on documentation and coordination protocols, and led nursing teams across travel assignments. Applies evidence-based practice and a detail-oriented review approach to quality outcomes, patient safety, and day-to-day healthcare operations.", "skills": ["Documentation Accuracy & Review", "Process Improvement", "Protocol & Standards Compliance", "Evidence-Based Practice", "Quality Improvement", "Patient Safety", "Staff Training & Mentoring", "Team Leadership & Workflow Coordination", "Medical Necessity Support", "Medicare/CMS Systems (ICM, FISS, HIMR)", "Interdisciplinary Collaboration", "Epic & Cerner EHR"], "pick": {"dcmc2": ["c1", "c2"], "medstar": ["m5", "m6", "m1", "m7", "m2", "m3"], "travel": ["t5", "t3", "t2", "t1", "t6"], "dcmc1": ["d2", "d5", "d1"], "epic": ["e1", "e4"]}}]};
+const TABS=[["overview","Overview"],["career-match","Career Match"],["resumes","My Resumes"],["jobs","Job Opportunities"],["cover-letters","Cover Letters"],["linkedin","LinkedIn Upgrade"],["interview","Interview Prep"],["plan","My 30-Day Plan"],["tracker","Application Tracker"]];
+const STATUSES=["Not Started","Applied","Interview Scheduled","Follow-Up","Offer Received","Closed"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- storage ---------- */
+const KEY="vm-career-dashboard-v1";
+let S={tasks:{},apps:null,letter:{c:"",r:"",m:""},resume:"master",letterKey:"general"};
+try{const raw=localStorage.getItem(KEY);if(raw)S=Object.assign(S,JSON.parse(raw))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* ---------- data ---------- */
+const STATS=[
+ {n:13,f:"13+",l:"Years of clinical nursing",w:"Career total, 2012 to today",v:"Payer review and case management postings commonly ask for 2–5 years. You bring the clinical judgment reviewers lean on when a case isn’t clear-cut."},
+ {n:50,f:"~50",l:"Patients’ records reviewed daily",w:"Travel RN · 2020–2024",v:"That’s queue-level volume: reading physician notes, labs and imaging quickly and flagging what’s missing. It’s the daily rhythm of remote clinical review."},
+ {n:15,f:"10–15",l:"Care transitions coordinated daily",w:"MedStar Georgetown · 2024–2026",v:"Discharge planning and safe transitions are core to concurrent review and case management, and to keeping hospital stays and readmissions down."},
+ {n:40,f:"~40",l:"Patients educated daily",w:"Kidney Transplant Coordinator, MedStar · 2024–2026",v:"Telephonic case managers spend their day explaining plans, medications and follow-up. You’ve done that at scale with high-acuity patients."},
+ {n:6,f:"~6",l:"Pediatric specialty clinics",w:"Dallas Children’s · 2016–2020",v:"Urology, behavioral health, GI and more. Range across specialties helps when review requests arrive from every service line."},
+ {n:30,f:"~30",l:"Patients documented daily",w:"Dallas Children’s · 2016–2020",v:"Reviewers depend on accurate, complete records. You know what good documentation looks like because you produced it every day."}
+];
+const BADGES=[["Clinical documentation review",1],["Medical necessity support",1],["Prior authorization coordination",1],["Medicare/CMS systems: ICM, FISS, HIMR",1],["Solid organ transplant coordination",1],["Discharge planning & care transitions",0],["Interdisciplinary collaboration",0],["Payer & insurance collaboration",0],["Clinical judgment",0],["Patient & caregiver education",0],["Team leadership & training",0],["Process improvement",0],["Epic",0],["Cerner",0],["Pediatric & adult care",0],["BSN",0],["PALS",0],["CPR",0]];
+
+const PATHS=[
+ {p:1,t:"Transplant Case Manager",s:[5,4,4,5],d:"Your strongest lane. Payers run dedicated transplant units, and postings typically require 1+ year of solid organ transplant nursing. You have nearly three years across kidney and pediatric transplant coordination, and you are still doing it. CCM certification usually appears as preferred, or as required within three to four years of hire, never before you apply."},
+ {p:1,t:"RN Case Manager",s:[4,3,4,5],d:"Telephonic and complex case management relies on your daily strengths: discharge planning for 10–15 patients, education for about 40, and coordination with insurers and case managers. The common screen is “1+ year case management.” Your answer: transplant coordination is case management in practice, and your resume shows it."},
+ {p:1,t:"Complex Care Coordinator",s:[5,4,3,3],d:"Closest to what you do now, often in health systems and value-based care groups. Entry is easy and the fit is excellent, but more of these roles are hybrid or on-site. Treat remote postings as high priority when they appear."},
+ {p:1,t:"Medicare Clinical Reviewer",s:[4,3,3,5],d:"Medicare contractors (MACs, program integrity contractors, QIOs) review records against CMS coverage rules, not InterQual or MCG. Your ICM, FISS and HIMR experience is rare among nurses applying. Pay in postings reviewed ranged from about $65K to $95K. Check each posting for claims review requirements."},
+ {p:2,t:"Clinical Review Nurse",s:[4,3,3,4],d:"Centene and Molina hire RNs with about 2–4 years of related experience for concurrent and prior authorization review. Hourly pay ranges are wide. Your documentation review and medical necessity support make you competitive. Expect a training period on their criteria."},
+ {p:2,t:"Prior Authorization Nurse",s:[4,3,3,4],d:"You’ve handled prior authorization from the provider side, securing the clinical information payers need. The payer-side role makes the determination itself, which you haven’t done independently. Frame your experience honestly as knowing exactly what a complete request looks like."},
+ {p:2,t:"RN Utilization Review",s:[3,3,4,3],d:"Hospital-side UR reviews admissions and continued stays against payer criteria and works closely with discharge planning, which you know well. Texas health systems post remote UR roles, often with InterQual or MCG listed as preferred and a TX or compact license required."},
+ {p:2,t:"Utilization Management Nurse",s:[3,2,3,4],d:"Large payers (Humana, Elevance) often want prior UM experience and a compact license, and many name MCG or InterQual. Strong pay and remote, but more screens to pass. Target roles that list those as preferred, and revisit after your license check."},
+ {p:2,t:"Patient Navigator",s:[4,5,2,2],d:"The easiest entry: navigation and education are second nature to you. It typically pays less and is more often on-site, so keep it as a fallback rather than the target."},
+ {p:3,t:"Clinical Appeals Nurse",s:[2,2,3,4],d:"Appeals reviewers usually need prior UM or denials experience and fluency in criteria and regulations. A realistic next step after 6–12 months in a review role."},
+ {p:3,t:"Clinical Quality Nurse",s:[2,2,3,3],d:"Quality roles usually ask for HEDIS, Star ratings or quality-measure abstraction experience. Your process-improvement work is a start, but expect to need that specific background."},
+ {p:3,t:"Clinical Documentation Specialist",s:[2,1,5,4],d:"Despite the name, CDI is a separate specialty: reviewing inpatient charts for coding accuracy and sending queries to physicians. It usually requires CDI experience or a CDI credential (CCDS or CDIP). It’s often among the better-paid remote nursing paths, so it’s a longer-term option."}
+];
+
+const JOBS=[
+ {id:"j1",p:1,cat:"Medicare Clinical Review",title:"Nurse Reviewer (Medicare)",co:"Commence",pay:"$82,000–$95,000",payNote:"Published range; pay period not stated on the posting",max:95000,remote:"us",remoteTxt:"Fully remote (posting location: Remote, VA)",link:"https://recruiting.paylocity.com/recruiting/jobs/Details/4433871/Commence/Nurse-Reviewer-Medicare",posted:"Not shown on posting",lic:"Current, unrestricted RN license; an active compact multistate license is also accepted",exp:"2–4 years of clinical experience applying judgment to medical necessity and coverage decisions under NCDs, LCDs and CMS policy; experience in medical or claims review (pre- or post-payment and/or utilization review)",iq:"Not mentioned. Reviews use CMS NCDs, LCDs and coverage policy.",why:"Medicare/CMS systems (ICM, FISS, HIMR), daily documentation review at volume, and medical necessity support as a transplant coordinator.",gap:"No formal claims-review job title. Lead with your medical record review work. MAC/RAC experience and a coding certificate are preferred only.",res:"ur"},
+ {id:"j2",p:1,cat:"Transplant Case Management",title:"Transplant Nurse Case Manager RN, Medicaid – Remote",co:"UnitedHealth Group",pay:"$58,300–$114,300",payNote:"Range published for applicants in certain states; annual",max:114300,remote:"us",remoteTxt:"Remote from anywhere in the U.S. (Req 2258253)",link:"https://careers.unitedhealthgroup.com/job/21295494",posted:"Not listed",lic:"Current, unrestricted RN license in your state of residence; able to add other states. Compact preferred, not required.",exp:"3+ years RN in hospital, acute or direct care; 1+ year of solid organ or bone marrow transplant nursing",iq:"Not mentioned",why:"Kidney transplant coordinator (2024–2026) and current transplant coordinator, BSN (preferred), plus discharge planning and patient education at scale.",gap:"CCM and 3+ years as a transplant coordinator are preferred. You have just under three years.",res:"cm"},
+ {id:"j3",p:1,cat:"Transplant Case Management",title:"Transplant Nurse Case Manager RN – Remote",co:"UnitedHealth Group",pay:"$60,200–$107,400",payNote:"Annual, full-time",max:107400,remote:"us",remoteTxt:"Remote within the U.S. (Req 2376867)",link:"https://careers.unitedhealthgroup.com/job/schaumburg/transplant-nurse-case-manager-rn-remote/34088/99991461040",posted:"Aug 31, 2026",lic:"RN license in state of residence AND a compact RN license are required",exp:"3+ years RN in hospital, acute or direct care; 1+ year with solid organ transplant or VAD patients",iq:"Not mentioned",why:"Solid organ transplant experience well beyond the 1-year minimum, with a BSN and discharge planning experience (both preferred).",gap:"Apply only if Nursys shows your license as multistate (compact). Posted in August, so confirm it’s still open.",res:"cm"},
+ {id:"j4",p:2,cat:"RN Case Management",title:"RN Case Manager, Inpatient Services – Remote in Texas",co:"UnitedHealth Group (WellMed / Optum)",pay:"Not published",payNote:"",max:0,remote:"tx",remoteTxt:"Remote for Texas residents (primary location Irving, TX); about 10% travel; driver’s license required (Req 2259859)",link:"https://careers.unitedhealthgroup.com/job/21352185",posted:"Not listed",lic:"Current, unrestricted RN license for the state of employment",exp:"BSN (or equivalent); 2+ years acute clinical experience; 1+ year managed care or case management; knowledge of UM and discharge planning",iq:"Not named. Posting refers to nationally recognized clinical guidelines.",why:"BSN, extensive discharge planning and care transitions, authorization coordination with insurers, and Dallas-area location.",gap:"No managed care or case manager title. Present transplant coordination as case management. CCM and bilingual skills are preferred.",res:"cm"},
+ {id:"j5",p:2,cat:"Clinical / Concurrent Review",title:"RN Clinical Review Nurse – Concurrent Review",co:"Centene (Texas Ambetter)",pay:"$27.02–$48.55/hour",payNote:"About $56K–$101K a year at full time (calculated, not published)",max:100984,remote:"tx",remoteTxt:"Remote – Texas (Job 1679184)",link:"https://jobs.centene.com/us/en/jobs/1679184/rn-clinical-review-nurse_concurrent-review/",posted:"Dec 10, 2026",lic:"RN state licensure",exp:"Nursing school graduate or BSN; 2–4 years related experience; 2+ years acute care",iq:"Not mentioned",why:"Medical necessity support, discharge planning and documentation review. Medicare knowledge is preferred, and your CMS systems fit.",gap:"The posting says they’re seeking managed care and UM experience. Confirm that your travel assignments count as acute care.",res:"ur"},
+ {id:"j6",p:2,cat:"Clinical / Concurrent Review",title:"Care Review Clinician (RN) – Remote",co:"Molina Healthcare",pay:"$23.76–$51.49/hour",payNote:"About $49K–$107K a year at full time (calculated, not published)",max:107099,remote:"us",remoteTxt:"Remote, telephonic; Mon–Fri 7am–6pm Eastern, flexible (Job ID 2038338)",link:"https://careers.molinahealthcare.com/job/united-states/care-review-clinician-rn-remote/21726/97762249328",posted:"Jul 21, 2026",lic:"Active, unrestricted RN license in the state of practice",exp:"2+ years in hospital acute care, inpatient review, prior authorization, managed care, or an equivalent combination",iq:"Not mentioned. Posting refers to established clinical guidelines.",why:"Hospital clinical experience plus prior authorization coordination. The role supports Medicare inpatient UM, where your CMS systems help.",gap:"Older posting, so confirm it’s still open. Eastern-time hours mean a 6am Central start. CPHM is preferred only.",res:"ur"}
+];
+const WATCH=[
+ {t:"Specialist Case Manager RN – Transplant (Remote)",co:"Highmark Health",n:"Boards show $86,400–$138,600, 7 years combined clinical or case management experience, transplant experience, and CCM within 36 months of hire. State or compact license.",u:"https://careers.highmarkhealth.org"},
+ {t:"RN – Transplant Nurse Case Manager – Remote",co:"The Cigna Group",n:"Boards show $77,500–$129,100 for the national version. Some versions require a California license, so check which one you open.",u:"https://jobs.thecignagroup.com"},
+ {t:"Registered Nurse Utilization Review (remote, Texas)",co:"Ascension",n:"Boards show roughly $78K–$119K, with a TX or compact license required. Several schedules (full-time, PRN).",u:"https://jobs.ascension.org"},
+ {t:"Clinical Reviewer – RN (Remote U.S.)",co:"Acentra Health",n:"Medicare and Medicaid review contractor. Postings mention Medicare (CMS) guideline knowledge.",u:"https://careers.acentra.com/us/jobs"}
+];
+const EXCLUDED=["Oscar Health – Utilization Review Nurse: requires MCG or InterQual experience and 1+ year of managed-care UR.","Kelsey-Seybold (UnitedHealth Group) – RN Concurrent Review: requires 5+ years of concurrent review.","Aetna – National Medical Excellence Case Manager: requires a compact license, 6+ months of CM/UM and critical care experience.","Elevance Health – Transplant Nurse II: open to Florida residents only.","UnitedHealth Group – RN Case Manager, El Paso: open to El Paso residents only.","Many Humana UM roles: require a compact license. Revisit after your Nursys check."];
+
+const LETTERS={
+ general:{label:"Adaptable letter",text:`Dear {manager},
+
+After more than 13 years as a registered nurse, most recently coordinating solid organ transplant care, I’m bringing my clinical experience into the {role} role at {company}.
+
+Transplant coordination taught me to work the way review and care management teams work. At MedStar Georgetown University Hospital, I reviewed medical records for completeness, identified the testing a case still needed, and worked with insurance representatives and case managers to secure the clinical information required for prior authorizations. I coordinated discharge planning and transitions of care for about 10 to 15 patients a day and educated roughly 40 patients a day on treatment plans, medications, and follow-up. Earlier, as a travel nurse, I reviewed physician documentation, labs, and imaging for about 50 patients a day and flagged anything missing or incomplete.
+
+I also bring hands-on experience with Medicare/CMS-based systems, including ICM, FISS, and HIMR, along with Epic and Cerner, a BSN, and a record of training and leading nurses and medical assistants.
+
+I’d welcome a conversation about how my experience can support your team. Thank you for your time and consideration.
+
+Sincerely,
+Victoria Moore, RN, BSN`},
+ ur:{label:"Utilization review letter",text:`Dear {manager},
+
+Clinical review is about reading a record carefully, recognizing what it shows and what’s missing, and documenting a clear, defensible picture of medical necessity. I’ve done that work for years, and I’m applying for the {role} position at {company} to do it full time.
+
+As a kidney transplant coordinator at MedStar Georgetown University Hospital, I reviewed clinical documentation and medical records for completeness, identified required diagnostic testing, and supported medical necessity determinations for patients moving through time-sensitive transplant evaluations. I worked directly with insurance representatives and case management teams to secure the clinical information needed for prior authorizations, so I know what a complete request looks like from both sides. As a travel nurse, I reviewed physician documentation, lab results, imaging, and treatment plans for about 50 patients a day and communicated gaps to the right clinicians.
+
+I have hands-on experience with Medicare/CMS-based systems, including ICM, FISS, and HIMR, as well as Epic and Cerner. I learn new criteria sets and review platforms quickly, and I bring 13+ years of clinical judgment across acute, outpatient, pediatric, and transplant care.
+
+Thank you for considering my application. I’d value the chance to discuss how I can contribute to your review team.
+
+Sincerely,
+Victoria Moore, RN, BSN`},
+ cm:{label:"RN case management letter",text:`Dear {manager},
+
+The patients I’ve cared for most closely, kidney and pediatric transplant patients, need someone who can coordinate across specialties, explain a complicated plan in plain language, and make sure nothing falls through the cracks between settings. That’s the work I want to continue in the {role} role at {company}.
+
+At MedStar Georgetown University Hospital, I coordinated discharge planning and safe transitions of care for about 10 to 15 patients a day and educated roughly 40 patients a day on treatment plans, medication management, and follow-up requirements. I worked alongside physicians, nurses, insurance representatives, and case management teams to keep care moving, including securing clinical information for prior authorizations. Today I coordinate transplant care for pediatric patients at Dallas Children’s Medical Center.
+
+Over 13+ years, I’ve also led nursing teams on travel assignments, trained new nurses and medical assistants, and supported families across six pediatric specialty clinics. I bring a BSN, experience with Epic, Cerner, and Medicare/CMS-based systems, and a steady, patient-centered approach to complex cases.
+
+I would welcome the opportunity to talk about how I can support your members. Thank you for your consideration.
+
+Sincerely,
+Victoria Moore, RN, BSN`}
+};
+
+const LI=[
+ {h:"Headline",t:"Registered Nurse, BSN | Clinical Documentation Review | Complex Care Coordination | Medicare/CMS Systems | Transplant Coordinator"},
+ {h:"About",t:`I’m a registered nurse with 13+ years of clinical experience across hospital, outpatient, pediatric, and solid organ transplant care, and I’m moving that experience into remote clinical review and case management.
+
+Most of my recent work has been the behind-the-scenes side of complex care. As a kidney transplant coordinator at MedStar Georgetown University Hospital, I reviewed medical records for completeness, identified required testing, supported medical necessity determinations, and worked with insurance representatives and case managers to secure what prior authorizations required. I coordinated transitions of care for 10–15 patients a day and educated about 40 patients a day on their treatment plans. Today I coordinate pediatric transplant care at Dallas Children’s Medical Center.
+
+Before that, as a travel nurse, I reviewed documentation, labs, and imaging for about 50 patients a day and served as team lead on assignments.
+
+What I bring:
+• Clinical documentation and medical record review
+• Medical necessity and prior authorization support
+• Discharge planning and care transitions
+• Medicare/CMS-based systems (ICM, FISS, HIMR), Epic, and Cerner
+• Training and mentoring nurses and medical assistants
+
+I’m open to remote roles in transplant and RN case management, clinical review, and utilization review.`},
+ {h:"Recruiter outreach message",t:`Hi {name}, I’m a BSN-prepared RN with 13+ years of experience, including nearly three years in transplant coordination (kidney and pediatric), and hands-on work with Medicare/CMS systems (ICM, FISS, HIMR). I’m pursuing remote transplant case management and clinical review roles and saw that you recruit for {company}. Would you be open to a quick conversation about current openings? Thank you, Victoria Moore, RN, BSN`},
+ {h:"Follow-up after applying",t:`Hello {name}, I recently applied for the {role} position (Req #) at {company} and wanted to share my continued interest. My background in kidney and pediatric transplant coordination, prior authorization support, and Medicare/CMS systems lines up closely with the role, and I’d welcome the chance to discuss it. Thank you for your time. Victoria Moore, RN, BSN`}
+];
+
+const QA=[
+ {q:"Tell me about yourself.",a:"I’m a registered nurse with over 13 years of experience across pediatric clinics, travel assignments, and transplant coordination. The common thread in my recent roles has been the review and coordination side of care: making sure records are complete, the right testing is done, authorizations have what they need, and patients move safely between settings. I’m looking for a remote role where that becomes my main focus, and this position fits it well.",tip:"Keep it under 60 seconds and end on why this role."},
+ {q:"How does transplant coordination translate to remote clinical review?",a:"A transplant evaluation can’t move forward until the record is complete, so much of my job was review. I read through medical records, identified missing diagnostic testing, and supported medical necessity determinations under time-sensitive requirements. I also worked with insurance representatives to secure clinical information for prior authorizations, so I understand what a reviewer needs to see. Clinical review is that same skill set: read the record, compare it to the standard, document clearly, and escalate what doesn’t fit.",tip:"This is your signature answer. Practice it until it feels natural."},
+ {q:"Walk me through how you’d review a request for medical necessity.",a:"First I’d make sure I have the full picture: diagnosis, history, current findings, what’s been tried, and what’s being requested. Then I’d compare that against the applicable criteria or coverage policy. If something is missing, I’d request it rather than assume. I’d document my findings so anyone reading the case understands the reasoning, and if the case doesn’t clearly meet criteria, I’d route it to the medical director per your process instead of making a call outside my role. Throughout, I’d keep the turnaround time in view.",tip:"Notice the answer respects the reviewer’s scope: nurses refer non-approvals to physicians."},
+ {q:"You haven’t used InterQual or MCG. How would you ramp up?",a:"You’re right, I haven’t used them yet. What I have done is apply clinical standards and protocols every day, and work in Medicare/CMS-based systems like FISS and HIMR as well as Epic and Cerner. I pick up new systems quickly. I’d lean on your training, practice on cases alongside experienced reviewers, and ask for feedback on my first audits so I’m accurate before I speed up.",tip:"Be direct. Don’t apologize or overexplain."},
+ {q:"How do you manage a high-volume queue with deadlines?",a:"On travel assignments I reviewed documentation, labs, and imaging for about 50 patients a day, and as a transplant coordinator I juggled multiple complex cases on time-sensitive evaluation timelines. I triage by deadline and risk first, keep my documentation current as I go rather than catching up at the end, and flag early when something is going to be late.",tip:""},
+ {q:"Tell me about a time you improved a process.",a:"In the transplant clinic, lab results were slowing down clinical decisions. I helped streamline the same-day lab draw process so results came back faster and the team could act sooner. It was a small change, but it meant patients got interventions earlier and visits were more productive.",tip:"If you can, add one concrete detail about what changed in the workflow."},
+ {q:"Describe your experience with Medicare/CMS systems.",a:"Build this answer from your own experience: name the role where you used ICM, FISS, and HIMR, what you used each one for, and how often. A clear, specific two-sentence answer is better than a long general one.",tip:"Prep note from Wesline: this is a differentiator. Know exactly what you did in each system before the interview."},
+ {q:"Why are you leaving the bedside?",a:"I’m not leaving nursing. I’m taking what I’ve learned at the bedside into a setting where I can affect care at a broader level. Every good review decision depends on clinical judgment, and after 13 years I have a lot of it to offer.",tip:""},
+ {q:"Tell me about a time you needed information a provider hadn’t sent.",a:"In transplant coordination this happened constantly: a case couldn’t move forward because a test or record was missing. I’d identify exactly what was needed, explain why, and follow up with the provider’s office or the care team until we had it, documenting each step. Being specific and courteous made people more responsive.",tip:""}
+];
+
+const WEEKS=[
+ {t:"Week 1: Position and launch",k:["Read all four resumes and send Wesline any corrections, including the Epic Health Services date","Check your license on Nursys: multistate (compact) or single-state","Update LinkedIn: headline, About section, and Open to work set to recruiters only","Create job alerts on UnitedHealth Group, Centene, Molina, Cigna, Highmark and Humana careers sites","Apply to the Priority 1 roles that fit your license result","Log each application in the tracker"]},
+ {t:"Week 2: Medicare and UM fluency",k:["Learn Medicare Parts A and B and how NCDs and LCDs work (Medicare Coverage Database)","Learn inpatient vs. observation status and the basics of the Two-Midnight rule","Map the UM workflow: prior authorization, concurrent review, retrospective review, peer-to-peer, appeals","Write your two-sentence ICM, FISS and HIMR answer","Send five recruiter outreach messages on LinkedIn","Connect with three transplant or utilization review nurses for informational chats"]},
+ {t:"Week 3: Review skills and interviews",k:["Learn what InterQual and MCG are from free overviews (no paid training)","Practice writing three short clinical summaries from made-up cases: findings, request, criteria, recommendation","Rehearse the transplant-to-clinical-review answer out loud until it’s natural","Practice four more interview answers from the Interview Prep tab","Apply to the Priority 2 roles","Tailor each cover letter using the employer and role fields"]},
+ {t:"Week 4: Follow up and refine",k:["Follow up on applications that are 7–10 days old","Do one mock interview with Wesline or a friend","Note which resume version and roles got responses","Adjust targeting toward what’s working","Research CCM eligibility for later (no purchase needed now)","Plan your next 30 days"]}
+];
+const RES=[
+ {t:"Medicare Coverage Database",k:"Free · CMS",d:"Search National and Local Coverage Determinations, the rules Medicare reviewers apply.",u:"https://www.cms.gov/medicare-coverage-database/search.aspx"},
+ {t:"CMS Internet-Only Manuals",k:"Free · CMS",d:"The Medicare Benefit Policy and Program Integrity manuals are the reference behind Medicare review work.",u:"https://www.cms.gov/medicare/regulations-guidance/manuals/internet-only-manuals-ioms"},
+ {t:"Nursys QuickConfirm",k:"Free",d:"Look up your license and see whether it’s multistate. Do this first.",u:"https://www.nursys.com"},
+ {t:"Nurse Licensure Compact",k:"Free",d:"How compact licenses work and which states participate.",u:"https://www.nurselicensurecompact.com"},
+ {t:"Texas Board of Nursing",k:"Free",d:"License verification and Texas-specific rules.",u:"https://www.bon.texas.gov"},
+ {t:"MCG Health",k:"Proprietary · employer training",d:"Product overviews are free to read. Formal MCG training normally comes from the employer that licenses it.",u:"https://www.mcg.com"},
+ {t:"InterQual",k:"Proprietary · employer training",d:"Another criteria set used by payers and hospitals. Like MCG, training is usually provided after hire. There’s no need to buy it.",u:""},
+ {t:"CCM certification (CCMC)",k:"Fee-based · later",d:"Often preferred or required within a few years of hire. Not needed before applying.",u:"https://ccmcertification.org"}
+];
+
+/* ---------- nav / routing ---------- */
+$("nav").innerHTML=TABS.map(([id,l])=>`<a href="#${id}" data-t="${id}">${l}</a>`).join("");
+const show=()=>{const h=location.hash.slice(1);const id=TABS.some(t=>t[0]===h)?h:"overview";
+ document.querySelectorAll("section.tab").forEach(s=>s.classList.toggle("on",s.id===id));
+ document.querySelectorAll("#nav a").forEach(a=>{if(a.dataset.t===id){a.setAttribute("aria-current","page");a.scrollIntoView({block:"nearest",inline:"nearest"})}else a.removeAttribute("aria-current")});
+ if(id==="overview")runCounters();};
+addEventListener("hashchange",()=>{show();const n=document.querySelector("nav.tabs");if(n&&scrollY>n.offsetTop)scrollTo({top:n.offsetTop})});
+
+/* ---------- overview ---------- */
+$("stats").innerHTML=STATS.map((s,i)=>`<div class="card stat"><div class="n" data-i="${i}">${s.f}</div><div class="lbl">${s.l}</div><div class="when">${s.w}</div><p class="small muted" style="margin:8px 0 0">${s.v}</p></div>`).join("");
+let counted=false;
+function runCounters(){if(counted||reduce)return;counted=true;document.querySelectorAll(".stat .n").forEach(el=>{const s=STATS[el.dataset.i];const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=k<1?Math.round(s.n*(1-(1-k)**3)):s.f;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}
+$("badges").innerHTML=BADGES.map(([b,k])=>`<span class="${k?"k":""}">${b}</span>`).join("");
+
+/* ---------- career match ---------- */
+const lbl=["Fit now","Ease of entry","Pay potential","Remote"];
+const ptitle={1:["Priority 1","Strongest immediate opportunities"],2:["Priority 2","Strategic transition opportunities"],3:["Priority 3","Need more training or experience"]};
+$("paths").innerHTML=[1,2,3].map(p=>`<div class="prio"><h2>${ptitle[p][1]}<span class="pill ${p===1?"":"gold"}">${ptitle[p][0]}</span></h2><div class="grid">${PATHS.filter(x=>x.p===p).map(x=>`<div class="card path"><div><h3>${x.t}</h3><p style="margin:0">${x.d}</p></div><div class="bars">${x.s.map((v,i)=>`<div><span>${lbl[i]}</span><i style="--w:${v*20}%" role="img" aria-label="${lbl[i]} ${v} of 5"></i></div>`).join("")}</div></div>`).join("")}</div></div>`).join("");
+
+/* ---------- resumes ---------- */
+const V=RESUME.variants;
+const when={master:"General use, and when a posting mixes review and care coordination.",ur:"Clinical review, utilization review, prior authorization and Medicare reviewer roles.",cm:"Transplant case management, RN case management and complex care coordination.",qo:"Quality, process-improvement and clinical operations roles."};
+function renderResume(){const v=V.find(x=>x.key===S.resume)||V[0];
+ $("rv").innerHTML=V.map(x=>`<button type="button" data-k="${x.key}" aria-pressed="${x.key===v.key}">${esc(x.label)}</button>`).join("");
+ $("rvWhen").innerHTML="<b>Best for:</b> "+when[v.key];
+ $("paper").innerHTML=`<div class="nm">${esc(RESUME.name)}</div><div class="hl">${esc(v.headline)}</div>
+ <h4>Professional Summary</h4><p>${esc(v.summary)}</p>
+ <h4>Core Competencies</h4><ul class="sk">${v.skills.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>
+ <h4>Professional Experience</h4>${RESUME.roles.map(r=>`<div class="jt"><span>${esc(r.title)}</span><span>${esc(r.dates)}</span></div><div class="org">${esc(r.org)} – ${esc(r.loc)}</div><ul>${(v.pick[r.id]||[]).map(b=>`<li>${esc(r.bullets[b])}</li>`).join("")}</ul>`).join("")}
+ <h4>Education</h4>${RESUME.education.map(e=>`<div class="jt" style="font-weight:400;color:inherit"><span><b>${esc(e[0])}</b>, ${esc(e[1])}</span><span>${esc(e[2])}</span></div>`).join("")}
+ <h4>Licenses &amp; Certifications</h4><ul>${RESUME.licenses.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>
+ <h4>Technical Skills</h4>${RESUME.tech.map(t=>`<div><b>${esc(t[0])}:</b> ${esc(t[1])}</div>`).join("")}`;}
+function resumeText(){const v=V.find(x=>x.key===S.resume)||V[0];const L=[RESUME.name,v.headline,"","PROFESSIONAL SUMMARY",v.summary,"","CORE COMPETENCIES",v.skills.join(" | "),"","PROFESSIONAL EXPERIENCE"];
+ RESUME.roles.forEach(r=>{L.push(`${r.title} | ${r.org} – ${r.loc} | ${r.dates}`);(v.pick[r.id]||[]).forEach(b=>L.push("• "+r.bullets[b]));L.push("")});
+ L.push("EDUCATION");RESUME.education.forEach(e=>L.push(`${e[0]}, ${e[1]} | ${e[2]}`));L.push("","LICENSES & CERTIFICATIONS");RESUME.licenses.forEach(l=>L.push("• "+l));L.push("","TECHNICAL SKILLS");RESUME.tech.forEach(t=>L.push(`${t[0]}: ${t[1]}`));return L.join("\n");}
+$("rv").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.resume=b.dataset.k;save();renderResume()});
+async function copyText(t,msgEl,ok){try{await navigator.clipboard.writeText(t);msgEl.textContent=ok||"Copied."}catch(e){msgEl.textContent="Copy was blocked here. Select the text and copy it manually."}setTimeout(()=>msgEl.textContent="",4000)}
+$("copyResume").addEventListener("click",()=>copyText(resumeText(),$("rsMsg"),"Resume text copied. Add your contact line at the top before pasting."));
+const inClaude=!!window.claude;
+if(!inClaude){$("printResume").hidden=false;$("printResume").addEventListener("click",()=>{document.body.classList.add("printing");window.print();document.body.classList.remove("printing")})}
+
+/* ---------- jobs ---------- */
+const appFor=id=>S.apps.find(a=>a.jobId===id);
+$("fc").innerHTML='<option value="">All categories</option>'+[...new Set(JOBS.map(j=>j.cat))].map(c=>`<option>${c}</option>`).join("");
+$("ft").innerHTML='<option value="">Any status</option>'+STATUSES.map(s=>`<option>${s}</option>`).join("");
+const resLabel=k=>(V.find(x=>x.key===k)||{}).label;
+function renderJobs(){const q=$("fq").value.toLowerCase(),c=$("fc").value,s=+$("fs").value,p=$("fp").value,r=$("fr").value,st=$("ft").value;
+ const list=JOBS.filter(j=>(!q||(j.title+" "+j.co).toLowerCase().includes(q))&&(!c||j.cat===c)&&(!s||j.max>=s)&&(!p||String(j.p)===p)&&(!r||j.remote===r)&&(!st||(appFor(j.id)||{}).status===st));
+ $("jobCount").textContent=`Showing ${list.length} of ${JOBS.length} verified openings`;
+ $("jobList").innerHTML=list.map(j=>{const a=appFor(j.id);return `<article class="card job"><div><span class="pill ${j.p===1?"":"gold"}">Priority ${j.p}</span> <span class="pill">${j.cat}</span></div>
+ <h3>${j.title}</h3><div class="co">${j.co}</div><div class="pay">${j.pay}</div>${j.payNote?`<div class="small muted">${j.payNote}</div>`:""}
+ <dl><dt>Remote eligibility</dt><dd>${j.remoteTxt}</dd><dt>Posted</dt><dd>${j.posted}</dd><dt>Verified</dt><dd>Dec 11, 2026 on employer site</dd><dt>License</dt><dd>${j.lic}</dd><dt>Experience</dt><dd>${j.exp}</dd><dt>InterQual / MCG</dt><dd>${j.iq}</dd><dt>Why you qualify</dt><dd>${j.why}</dd><dt>Possible gaps</dt><dd>${j.gap}</dd><dt>Use resume</dt><dd>${resLabel(j.res)}</dd></dl>
+ <div class="act"><a class="btn" href="${j.link}" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Apply Now</a><label class="small" for="st-${j.id}" style="margin-left:4px">Status</label><select id="st-${j.id}" data-job="${j.id}">${STATUSES.map(x=>`<option ${a&&a.status===x?"selected":""}>${x}</option>`).join("")}</select></div></article>`}).join("")||'<p class="card">No openings match these filters.</p>';}
+["fq","fc","fs","fp","fr","ft"].forEach(id=>$(id).addEventListener("input",renderJobs));
+$("jobList").addEventListener("change",e=>{const id=e.target.dataset.job;if(!id)return;setStatus(appFor(id),e.target.value)});
+$("watch").innerHTML=WATCH.map(w=>`<div class="card"><span class="pill gold">Not verified on employer site</span><h3 style="margin-top:10px;font-size:19px">${w.t}</h3><div class="co" style="color:var(--tealT);font-weight:700">${w.co}</div><p class="small" style="margin:8px 0">${w.n}</p><a href="${w.u}" target="_blank" rel="noopener">Search ${w.co} careers</a></div>`).join("");
+$("excluded").innerHTML=EXCLUDED.map(x=>`<li>${x}</li>`).join("");
+
+/* ---------- letters ---------- */
+["c","r","m"].forEach(k=>$("l"+k).value=S.letter[k]||"");
+function fill(t,hl){const v={company:S.letter.c||"your organization",role:S.letter.r||"open",manager:S.letter.m||"Hiring Team"};return t.split(/(\{company\}|\{role\}|\{manager\})/).map(p=>{const m=p.match(/^\{(\w+)\}$/);if(m)return hl?`<mark>${esc(v[m[1]])}</mark>`:v[m[1]];return hl?esc(p):p}).join("")}
+function renderLetter(){$("lt").innerHTML=Object.entries(LETTERS).map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${k===S.letterKey}">${l.label}</button>`).join("");$("letter").innerHTML=fill(LETTERS[S.letterKey].text,true)}
+["c","r","m"].forEach(k=>$("l"+k).addEventListener("input",e=>{S.letter[k]=e.target.value.trim();save();renderLetter()}));
+$("lt").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.letterKey=b.dataset.k;save();renderLetter()});
+$("copyLetter").addEventListener("click",()=>copyText(fill(LETTERS[S.letterKey].text,false),$("clMsg"),"Letter copied."));
+
+/* ---------- linkedin ---------- */
+$("liList").innerHTML=LI.map((x,i)=>`<div class="card"><div class="hd"><h3 style="margin:0">${x.h}</h3><div style="display:flex;gap:10px;align-items:center"><span class="small muted" id="lim${i}" role="status"></span><button class="btn ghost" data-i="${i}">Copy</button></div></div><pre>${esc(x.t)}</pre>${/\{/.test(x.t)?'<p class="small muted" style="margin:10px 0 0">Swap the words in braces for the recruiter’s name, the company and the role before sending.</p>':""}${x.h==="Headline"?`<p class="small muted" style="margin:10px 0 0">${x.t.length} of 220 characters</p>`:""}</div>`).join("");
+$("liList").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;copyText(LI[b.dataset.i].t,$("lim"+b.dataset.i),"Copied.")});
+
+/* ---------- interview ---------- */
+$("qa").innerHTML=QA.map((x,i)=>`<details ${i===1?"open":""}><summary>${x.q}</summary><div class="ans"><p>${x.a}</p>${x.tip?`<p class="tip">${x.tip}</p>`:""}</div></details>`).join("");
+
+/* ---------- plan ---------- */
+const allTasks=WEEKS.flatMap((w,wi)=>w.k.map((_,ti)=>`w${wi}t${ti}`));
+function renderPlan(){$("weeks").innerHTML=WEEKS.map((w,wi)=>{const d=w.k.filter((_,ti)=>S.tasks[`w${wi}t${ti}`]).length;return `<div class="card week"><h3>${w.t}<small>${d}/${w.k.length}</small></h3>${w.k.map((t,ti)=>{const id=`w${wi}t${ti}`;return `<div class="task ${S.tasks[id]?"done":""}"><input type="checkbox" id="${id}" ${S.tasks[id]?"checked":""}><label for="${id}">${t}</label></div>`}).join("")}</div>`}).join("");updateRing()}
+$("weeks").addEventListener("change",e=>{const id=e.target.id;if(!/^w\d+t\d+$/.test(id))return;const wi=+id[1];const before=WEEKS[wi].k.every((_,ti)=>S.tasks[`w${wi}t${ti}`]);S.tasks[id]=e.target.checked;save();renderPlan();const after=WEEKS[wi].k.every((_,ti)=>S.tasks[`w${wi}t${ti}`]);if(after&&!before)confetti()});
+$("res").innerHTML=RES.map(r=>`<div class="card"><span class="pill ${/Free/.test(r.k)?"":"gold"}">${r.k}</span><h3 style="margin-top:10px;font-size:19px">${r.u?`<a href="${r.u}" target="_blank" rel="noopener">${r.t}</a>`:r.t}</h3><p class="small" style="margin:0">${r.d}</p></div>`).join("");
+function updateRing(){const d=allTasks.filter(t=>S.tasks[t]).length,p=Math.round(d/allTasks.length*100);$("ringArc").setAttribute("stroke-dashoffset",264-264*p/100);$("ringPct").textContent=p+"%";$("ringTxt").textContent=`${d} of ${allTasks.length} plan tasks done`}
+
+/* ---------- tracker ---------- */
+if(!Array.isArray(S.apps))S.apps=JOBS.map(j=>({id:j.id,jobId:j.id,title:j.title,co:j.co,link:j.link,status:"Not Started",applied:"",notes:""}));
+let fStatus="";
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
+function setStatus(a,st){if(!a)return;const prev=a.status;a.status=st;if(st==="Applied"&&!a.applied)a.applied=today();save();renderApps();renderJobs();if(st==="Offer Received"&&prev!==st)confetti()}
+$("aStatus").innerHTML=STATUSES.map(s=>`<option>${s}</option>`).join("");
+function renderApps(){
+ $("pipe").innerHTML=`<button type="button" data-s="" aria-pressed="${fStatus===""}"><b>${S.apps.length}</b>All</button>`+STATUSES.map(s=>`<button type="button" data-s="${s}" aria-pressed="${fStatus===s}"><b>${S.apps.filter(a=>a.status===s).length}</b>${s}</button>`).join("");
+ const list=S.apps.filter(a=>!fStatus||a.status===fStatus);
+ $("apps").innerHTML=list.map(a=>`<div class="app" data-id="${esc(a.id)}"><div><div class="t">${/^https:\/\//.test(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener">${esc(a.title)}</a>`:esc(a.title)}</div><div class="small muted">${esc(a.co)}</div>${a.applied?`<div class="small" style="color:var(--goldT);font-weight:700">Applied ${esc(a.applied)}</div>`:""}</div>
+ <div><label class="small" for="as-${esc(a.id)}">Status</label><select id="as-${esc(a.id)}" data-f="status">${STATUSES.map(s=>`<option ${a.status===s?"selected":""}>${s}</option>`).join("")}</select></div>
+ <div><label class="small" for="an-${esc(a.id)}">Notes</label><textarea id="an-${esc(a.id)}" data-f="notes" rows="2" placeholder="Recruiter name, follow-up date…">${esc(a.notes)}</textarea></div>
+ <button class="x" type="button" data-del="1" aria-label="Remove ${esc(a.title)}">×</button></div>`).join("")||'<p class="muted">Nothing with this status yet.</p>';
+ const n=s=>S.apps.filter(a=>a.status===s).length;
+ $("ovApps").innerHTML=`<p style="margin:0">${n("Applied")+n("Interview Scheduled")+n("Follow-Up")+n("Offer Received")} active · ${n("Not Started")} not started · ${n("Interview Scheduled")} interviews</p><p style="margin:6px 0 0"><a href="#tracker">Open the tracker</a></p>`;
+}
+$("pipe").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;fStatus=b.dataset.s;renderApps()});
+$("apps").addEventListener("change",e=>{const row=e.target.closest(".app");if(!row)return;const a=S.apps.find(x=>x.id===row.dataset.id);if(e.target.dataset.f==="status")setStatus(a,e.target.value)});
+$("apps").addEventListener("input",e=>{if(e.target.dataset.f!=="notes")return;const a=S.apps.find(x=>x.id===e.target.closest(".app").dataset.id);a.notes=e.target.value;save()});
+let lastDel=null;
+$("apps").addEventListener("click",e=>{if(!e.target.dataset.del)return;const id=e.target.closest(".app").dataset.id;const i=S.apps.findIndex(x=>x.id===id);lastDel={a:S.apps[i],i};S.apps.splice(i,1);save();renderApps();renderJobs();$("csvMsg").innerHTML='Removed. <button type="button" id="undoDel" class="btn ghost" style="min-height:36px;padding:4px 12px">Undo</button>'});
+$("csvMsg").addEventListener("click",e=>{if(e.target.id!=="undoDel"||!lastDel)return;S.apps.splice(lastDel.i,0,lastDel.a);lastDel=null;save();renderApps();renderJobs();$("csvMsg").textContent="Restored."});
+$("addForm").addEventListener("submit",e=>{e.preventDefault();const a={id:"c"+Date.now(),jobId:"",title:$("aTitle").value.trim(),co:$("aCo").value.trim(),link:$("aLink").value.trim(),status:$("aStatus").value,applied:"",notes:""};if(a.status==="Applied")a.applied=today();S.apps.push(a);save();e.target.reset();fStatus="";renderApps()});
+const csv=()=>{const q=v=>`"${String(v??"").replace(/"/g,'""')}"`;return [["Job title","Employer","Status","Date applied","Posting link","Notes"].map(q).join(",")].concat(S.apps.map(a=>[a.title,a.co,a.status,a.applied,a.link,a.notes].map(q).join(","))).join("\r\n")};
+let dl=null;if(inClaude&&window.claude.use){window.claude.use("downloads").then(d=>{dl=d}).catch(()=>{})}
+$("exportCsv").addEventListener("click",async()=>{const name=`Victoria_Moore_Applications_${today()}.csv`;const data=csv();
+ if(dl){try{await dl.save({filename:name,data});$("csvMsg").textContent="CSV saved.";return}catch(err){if(err&&err.code==="declined"){$("csvMsg").textContent="Download cancelled.";return}}}
+ if(!inClaude){const url=URL.createObjectURL(new Blob([data],{type:"text/csv"}));const a=document.createElement("a");a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),2000);$("csvText").value=data;$("csvBox").classList.add("on");$("csvMsg").textContent="CSV downloaded. If no file appeared, copy the text below.";return}
+ $("csvText").value=data;$("csvBox").classList.add("on");$("csvMsg").textContent="Downloads aren’t available in this view. Use Copy CSV or the text below.";});
+$("copyCsv").addEventListener("click",()=>{$("csvText").value=csv();$("csvBox").classList.add("on");copyText(csv(),$("csvMsg"),"CSV copied. Paste it into a spreadsheet.")});
+
+/* ---------- confetti ---------- */
+function confetti(){if(reduce)return;const c=$("confetti"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;const cols=["#C8A66B","#137C80","#BFD8CF","#e2c690","#6fc9c4"];
+ const P=Array.from({length:140},()=>({x:innerWidth/2+(Math.random()-.5)*200,y:innerHeight*.35,vx:(Math.random()-.5)*12,vy:-Math.random()*12-4,r:Math.random()*6+3,c:cols[Math.random()*cols.length|0],a:Math.random()*6}));
+ const t0=performance.now();(function f(t){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.a+=.15;x.fillStyle=p.c;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});if(t-t0<1800)requestAnimationFrame(f);else x.clearRect(0,0,c.width,c.height)})(t0)}
+
+renderResume();renderJobs();renderLetter();renderPlan();renderApps();show();
+}
+</script>
+<style>
+@media print{body.printing>*:not(main){display:none}body.printing main>section:not(#resumes){display:none!important}body.printing #resumes>*:not(.paper){display:none}body.printing .paper{box-shadow:none;padding:0;max-width:none}}
+</style>
+</body>
+</html>
